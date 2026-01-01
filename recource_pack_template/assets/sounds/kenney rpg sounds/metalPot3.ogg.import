@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dqg6ohmdkr4si"
+path="res://.godot/imported/metalPot3.ogg-ab73b9df6b489f638e29fa5f6f111ece.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney rpg sounds/metalPot3.ogg"
+dest_files=["res://.godot/imported/metalPot3.ogg-ab73b9df6b489f638e29fa5f6f111ece.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

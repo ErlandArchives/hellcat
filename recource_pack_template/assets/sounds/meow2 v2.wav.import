@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cuq828nccv2eb"
+path="res://.godot/imported/meow2 v2.wav-f83a4509c461963fcc19e9a90fe4f6ea.sample"
+
+[deps]
+
+source_file="res://assets/sounds/meow2 v2.wav"
+dest_files=["res://.godot/imported/meow2 v2.wav-f83a4509c461963fcc19e9a90fe4f6ea.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=0
+compress/mode=0

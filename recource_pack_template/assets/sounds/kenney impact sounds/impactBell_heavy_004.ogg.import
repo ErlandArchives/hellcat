@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dps8rr3cx41e7"
+path="res://.godot/imported/impactBell_heavy_004.ogg-0afeb3cb1b16350c93d62eea46adf589.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney impact sounds/impactBell_heavy_004.ogg"
+dest_files=["res://.godot/imported/impactBell_heavy_004.ogg-0afeb3cb1b16350c93d62eea46adf589.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

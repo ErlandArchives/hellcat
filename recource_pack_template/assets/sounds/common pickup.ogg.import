@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://csvkk8b0lpoju"
+path="res://.godot/imported/common pickup.ogg-fc3cf2bcc0ba0525447a1ec6293bfc6d.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/common pickup.ogg"
+dest_files=["res://.godot/imported/common pickup.ogg-fc3cf2bcc0ba0525447a1ec6293bfc6d.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

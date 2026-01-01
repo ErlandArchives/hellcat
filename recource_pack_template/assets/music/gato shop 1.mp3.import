@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dotq4smjymeav"
+path="res://.godot/imported/gato shop 1.mp3-f9ff37a7e38ccb93212183c3d9b19dad.mp3str"
+
+[deps]
+
+source_file="res://assets/music/gato shop 1.mp3"
+dest_files=["res://.godot/imported/gato shop 1.mp3-f9ff37a7e38ccb93212183c3d9b19dad.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

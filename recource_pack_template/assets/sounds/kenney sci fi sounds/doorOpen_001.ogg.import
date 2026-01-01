@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bni86mc8q6oyx"
+path="res://.godot/imported/doorOpen_001.ogg-d4b5bea6a8ddc77badf24a83914fc68c.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney sci fi sounds/doorOpen_001.ogg"
+dest_files=["res://.godot/imported/doorOpen_001.ogg-d4b5bea6a8ddc77badf24a83914fc68c.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

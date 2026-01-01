@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://d0urlc1ma0xyx"
+path="res://.godot/imported/doorClose_2.ogg-d7cd3b405aa63e4fc3d749e6b37a86d1.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney rpg sounds/doorClose_2.ogg"
+dest_files=["res://.godot/imported/doorClose_2.ogg-d7cd3b405aa63e4fc3d749e6b37a86d1.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

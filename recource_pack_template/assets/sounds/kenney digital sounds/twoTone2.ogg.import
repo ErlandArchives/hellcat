@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cs8glw7my783l"
+path="res://.godot/imported/twoTone2.ogg-6d904c37f5b6aa1e10203b61a5b99789.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney digital sounds/twoTone2.ogg"
+dest_files=["res://.godot/imported/twoTone2.ogg-6d904c37f5b6aa1e10203b61a5b99789.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

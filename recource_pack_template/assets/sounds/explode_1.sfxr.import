@@ -1,0 +1,14 @@
+[remap]
+
+importer="com.timothyqiu.gdfxr.importer"
+type="AudioStreamWAV"
+uid="uid://cjgcptuxoenvf"
+path="res://.godot/imported/explode_1.sfxr-bfd9580b8d4d32db3d0b34da3e381cd2.sample"
+
+[deps]
+
+source_file="res://assets/sounds/explode_1.sfxr"
+dest_files=["res://.godot/imported/explode_1.sfxr-bfd9580b8d4d32db3d0b34da3e381cd2.sample"]
+
+[params]
+

@@ -1,0 +1,7 @@
+[gd_resource type="Theme" load_steps=2 format=3 uid="uid://dsd5ef56hpcvq"]
+
+[ext_resource type="FontFile" uid="uid://dm531yklpdji8" path="res://assets/ui/Themes and fonts/dante-4x7.ttf" id="1"]
+
+[resource]
+default_font = ExtResource("1")
+default_font_size = 28

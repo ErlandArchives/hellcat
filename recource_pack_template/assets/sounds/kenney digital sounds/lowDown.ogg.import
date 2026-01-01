@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://daw2sw06odd85"
+path="res://.godot/imported/lowDown.ogg-063c4c2e02e892041f55763025537a9c.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney digital sounds/lowDown.ogg"
+dest_files=["res://.godot/imported/lowDown.ogg-063c4c2e02e892041f55763025537a9c.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

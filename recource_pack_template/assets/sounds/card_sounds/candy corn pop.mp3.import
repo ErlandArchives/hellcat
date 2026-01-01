@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://daur36vf0giiw"
+path="res://.godot/imported/candy corn pop.mp3-e77b0626d18778649d2c0ee4cf56f551.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/card_sounds/candy corn pop.mp3"
+dest_files=["res://.godot/imported/candy corn pop.mp3-e77b0626d18778649d2c0ee4cf56f551.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0.03
+bpm=0.0
+beat_count=0
+bar_beats=4

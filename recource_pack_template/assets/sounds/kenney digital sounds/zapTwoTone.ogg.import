@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dbul5c63mu4pu"
+path="res://.godot/imported/zapTwoTone.ogg-443cd31ef0cb8e22360c13f66fcdab3c.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney digital sounds/zapTwoTone.ogg"
+dest_files=["res://.godot/imported/zapTwoTone.ogg-443cd31ef0cb8e22360c13f66fcdab3c.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

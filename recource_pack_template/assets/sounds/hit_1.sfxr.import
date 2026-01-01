@@ -1,0 +1,14 @@
+[remap]
+
+importer="com.timothyqiu.gdfxr.importer"
+type="AudioStreamWAV"
+uid="uid://bmho8lo2a5fi2"
+path="res://.godot/imported/hit_1.sfxr-1471194cb04abd19d863ede9e371bfae.sample"
+
+[deps]
+
+source_file="res://assets/sounds/hit_1.sfxr"
+dest_files=["res://.godot/imported/hit_1.sfxr-1471194cb04abd19d863ede9e371bfae.sample"]
+
+[params]
+

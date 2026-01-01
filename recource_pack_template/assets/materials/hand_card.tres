@@ -1,0 +1,48 @@
+[gd_resource type="ShaderMaterial" load_steps=4 format=3 uid="uid://b6a4dqjfvv1kc"]
+
+[ext_resource type="Shader" uid="uid://cgonjuufcwo72" path="res://src/vfx/card_3d.gdshader" id="1"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_kna2g"]
+frequency = 0.0193
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_oq7p8"]
+width = 100
+height = 100
+noise = SubResource("FastNoiseLite_kna2g")
+seamless = true
+seamless_blend_skirt = 0.494
+
+[resource]
+resource_local_to_scene = true
+shader = ExtResource("1")
+shader_parameter/fov = 90.0
+shader_parameter/cull_back = false
+shader_parameter/y_rot = 0.0
+shader_parameter/x_rot = 0.0
+shader_parameter/inset = 0.0
+shader_parameter/tint = Color(1, 1, 1, 1)
+shader_parameter/front_scale = Vector2(1, 1)
+shader_parameter/front_normal = null
+shader_parameter/back_scale = Vector2(1, 1.333)
+shader_parameter/normal_direction = Vector3(0, 0, -1)
+shader_parameter/light_color = Color(1, 1, 1, 1)
+shader_parameter/min_light_range = 0.0
+shader_parameter/max_light_range = 0.5
+shader_parameter/charge_ratio = 0.0
+shader_parameter/charge_border = 0.01999999955296
+shader_parameter/charge_noise_speed = Vector2(0, 0)
+shader_parameter/charge_noise_influence = 0.0
+shader_parameter/charge_oscillation_size = 0.20000000298024
+shader_parameter/primary_frequency = 23.67
+shader_parameter/secondary_frequency = 37.445
+shader_parameter/card_size = Vector2(68, 133.333)
+shader_parameter/oscillation_area_scale = Vector2(1.147, 1.147)
+shader_parameter/oscillation_speed = 2.0
+shader_parameter/charge_noise = SubResource("NoiseTexture2D_oq7p8")
+shader_parameter/mask = null
+shader_parameter/min_cut = 40.0
+shader_parameter/max_cut = 75.0
+shader_parameter/cut_positions = PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/cut_count = 1
+shader_parameter/dithering = false
+shader_parameter/quantize_groups = 2

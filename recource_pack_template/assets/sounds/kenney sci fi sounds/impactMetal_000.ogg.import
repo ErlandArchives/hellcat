@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c4h248e0dxrsj"
+path="res://.godot/imported/impactMetal_000.ogg-0b11b340f0f257bf166d2deb700f8b47.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney sci fi sounds/impactMetal_000.ogg"
+dest_files=["res://.godot/imported/impactMetal_000.ogg-0b11b340f0f257bf166d2deb700f8b47.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://gu2spaos58bt"
+path="res://.godot/imported/lowThreeTone.ogg-9a8ed341d07ead786c7c7f14f21aab43.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney digital sounds/lowThreeTone.ogg"
+dest_files=["res://.godot/imported/lowThreeTone.ogg-9a8ed341d07ead786c7c7f14f21aab43.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

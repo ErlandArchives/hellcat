@@ -1,0 +1,14 @@
+[remap]
+
+importer="com.timothyqiu.gdfxr.importer"
+type="AudioStreamWAV"
+uid="uid://c6qkgy7bf7024"
+path="res://.godot/imported/worm_boss_ground.sfxr-202a854a5147008efb36fd82a4f9b08c.sample"
+
+[deps]
+
+source_file="res://assets/sounds/enemy_sounds/worm_boss_ground.sfxr"
+dest_files=["res://.godot/imported/worm_boss_ground.sfxr-202a854a5147008efb36fd82a4f9b08c.sample"]
+
+[params]
+

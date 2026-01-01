@@ -1,0 +1,14 @@
+[remap]
+
+importer="com.timothyqiu.gdfxr.importer"
+type="AudioStreamWAV"
+uid="uid://diode2bl886bw"
+path="res://.godot/imported/land.sfxr-74a52b3ef56db5a034a1760f59a14979.sample"
+
+[deps]
+
+source_file="res://assets/sounds/land.sfxr"
+dest_files=["res://.godot/imported/land.sfxr-74a52b3ef56db5a034a1760f59a14979.sample"]
+
+[params]
+

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://1g5yfb0uteng"
+path="res://.godot/imported/bookClose.ogg-ae018fe1183dd498876f93eaee23f662.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney rpg sounds/bookClose.ogg"
+dest_files=["res://.godot/imported/bookClose.ogg-ae018fe1183dd498876f93eaee23f662.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

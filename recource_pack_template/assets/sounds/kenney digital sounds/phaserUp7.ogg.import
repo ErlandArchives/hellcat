@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ceduuwhtdvl5j"
+path="res://.godot/imported/phaserUp7.ogg-7b5d2eb9fd5bf3f7b9e8e0377f531fcc.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney digital sounds/phaserUp7.ogg"
+dest_files=["res://.godot/imported/phaserUp7.ogg-7b5d2eb9fd5bf3f7b9e8e0377f531fcc.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://sosebuascq4w"
+path="res://.godot/imported/highDown.ogg-ba33944bd2f7eb65b9837816ad34061e.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney digital sounds/highDown.ogg"
+dest_files=["res://.godot/imported/highDown.ogg-ba33944bd2f7eb65b9837816ad34061e.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://da0y5ge57yefq"
+path="res://.godot/imported/spaceEngine_003.ogg-17220637b1227fd4516b82ee75ed336c.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney sci fi sounds/spaceEngine_003.ogg"
+dest_files=["res://.godot/imported/spaceEngine_003.ogg-17220637b1227fd4516b82ee75ed336c.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

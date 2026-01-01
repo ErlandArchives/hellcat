@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dl0gmp6ux7x03"
+path="res://.godot/imported/powerUp6.ogg-05f27e7db9698f68356cb330a023de04.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney digital sounds/powerUp6.ogg"
+dest_files=["res://.godot/imported/powerUp6.ogg-05f27e7db9698f68356cb330a023de04.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

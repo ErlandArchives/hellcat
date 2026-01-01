@@ -1,0 +1,51 @@
+[gd_resource type="ShaderMaterial" load_steps=4 format=3 uid="uid://bh8xlfk5y2bus"]
+
+[ext_resource type="Shader" uid="uid://cgonjuufcwo72" path="res://src/vfx/card_3d.gdshader" id="1"]
+
+[sub_resource type="Gradient" id="Gradient_o2qfe"]
+offsets = PackedFloat32Array(0, 0.115332, 0.167, 0.215739, 0.451832, 0.501, 0.553596, 0.788331, 0.835, 0.883311, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_86r8x"]
+gradient = SubResource("Gradient_o2qfe")
+width = 68
+height = 100
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.760432, 0.504274)
+repeat = 1
+
+[resource]
+resource_local_to_scene = true
+shader = ExtResource("1")
+shader_parameter/fov = 40.556
+shader_parameter/cull_back = false
+shader_parameter/y_rot = 10.0
+shader_parameter/x_rot = 10.0
+shader_parameter/inset = 0.0
+shader_parameter/tint = Color(1, 1, 1, 1)
+shader_parameter/front_scale = Vector2(1, 1)
+shader_parameter/front_normal = SubResource("GradientTexture2D_86r8x")
+shader_parameter/back_scale = Vector2(1, 1.66667)
+shader_parameter/normal_direction = Vector3(-0.769199, -0.193745, 0.60893)
+shader_parameter/light_color = Color(0.980972, 0.993839, 1, 1)
+shader_parameter/min_light_range = 0.0
+shader_parameter/max_light_range = 0.5
+shader_parameter/charge_ratio = 0.0
+shader_parameter/charge_border = 0.0
+shader_parameter/charge_noise_speed = Vector2(0, 0)
+shader_parameter/charge_noise_influence = 0.0
+shader_parameter/charge_oscillation_size = 0.0
+shader_parameter/primary_frequency = 21.3
+shader_parameter/secondary_frequency = 30.0
+shader_parameter/card_size = Vector2(68, 100)
+shader_parameter/oscillation_area_scale = Vector2(1, 1)
+shader_parameter/oscillation_speed = 1.0
+shader_parameter/charge_noise = null
+shader_parameter/mask = null
+shader_parameter/min_cut = 20.0
+shader_parameter/max_cut = 40.0
+shader_parameter/cut_positions = PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/cut_count = 1
+shader_parameter/dithering = false
+shader_parameter/quantize_groups = 2

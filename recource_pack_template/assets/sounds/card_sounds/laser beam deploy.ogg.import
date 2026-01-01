@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://baww3h71qc5bc"
+path="res://.godot/imported/laser beam deploy.ogg-7b7dddcb2c42797d865d2fbfadd4e47e.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/card_sounds/laser beam deploy.ogg"
+dest_files=["res://.godot/imported/laser beam deploy.ogg-7b7dddcb2c42797d865d2fbfadd4e47e.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cg4bm3ioomxa8"
+path="res://.godot/imported/phaserDown3.ogg-a6c33101141c3fe97a6181feeb8c8d81.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney digital sounds/phaserDown3.ogg"
+dest_files=["res://.godot/imported/phaserDown3.ogg-a6c33101141c3fe97a6181feeb8c8d81.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

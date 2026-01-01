@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cgtyet8a1ke51"
+path="res://.godot/imported/rusty pistol v2.ogg-ce475d2a26c51626d435676d4ecfbef9.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/card_sounds/rusty pistol v2.ogg"
+dest_files=["res://.godot/imported/rusty pistol v2.ogg-ce475d2a26c51626d435676d4ecfbef9.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

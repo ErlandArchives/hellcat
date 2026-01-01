@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://chvqk5084nher"
+path="res://.godot/imported/plasma ball.ogg-c7c22f86a536ce242c3e4158da3009f7.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/plasma ball.ogg"
+dest_files=["res://.godot/imported/plasma ball.ogg-c7c22f86a536ce242c3e4158da3009f7.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://5weqvo70x22"
+path="res://.godot/imported/pepSound4.ogg-f50f5f17865ee82f4bf0ebfa985d4a93.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney digital sounds/pepSound4.ogg"
+dest_files=["res://.godot/imported/pepSound4.ogg-f50f5f17865ee82f4bf0ebfa985d4a93.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

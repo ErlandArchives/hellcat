@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dfn3ex4djhhc6"
+path="res://.godot/imported/spaceTrash1.ogg-253adb6903280f2be2f9a7d22924cb9f.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney digital sounds/spaceTrash1.ogg"
+dest_files=["res://.godot/imported/spaceTrash1.ogg-253adb6903280f2be2f9a7d22924cb9f.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

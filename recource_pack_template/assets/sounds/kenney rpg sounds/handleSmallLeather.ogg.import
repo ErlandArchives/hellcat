@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dd8clip0ffdlt"
+path="res://.godot/imported/handleSmallLeather.ogg-8e05a16e82d13a3c92706dc7d89f2665.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney rpg sounds/handleSmallLeather.ogg"
+dest_files=["res://.godot/imported/handleSmallLeather.ogg-8e05a16e82d13a3c92706dc7d89f2665.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

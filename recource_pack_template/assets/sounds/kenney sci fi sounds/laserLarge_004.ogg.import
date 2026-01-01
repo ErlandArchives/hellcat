@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dq8ydad53e1xd"
+path="res://.godot/imported/laserLarge_004.ogg-5deb564b94ad98c36df3bf698cbc6cbd.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney sci fi sounds/laserLarge_004.ogg"
+dest_files=["res://.godot/imported/laserLarge_004.ogg-5deb564b94ad98c36df3bf698cbc6cbd.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

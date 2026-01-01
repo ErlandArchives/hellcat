@@ -1,0 +1,14 @@
+[remap]
+
+importer="com.timothyqiu.gdfxr.importer"
+type="AudioStreamWAV"
+uid="uid://ctoa1l3j1p71e"
+path="res://.godot/imported/death_1.sfxr-d8bd231a6b93e18b739e268db7c7e5b8.sample"
+
+[deps]
+
+source_file="res://assets/sounds/death_1.sfxr"
+dest_files=["res://.godot/imported/death_1.sfxr-d8bd231a6b93e18b739e268db7c7e5b8.sample"]
+
+[params]
+

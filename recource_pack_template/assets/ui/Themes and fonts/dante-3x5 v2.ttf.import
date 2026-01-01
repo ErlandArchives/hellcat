@@ -1,0 +1,36 @@
+[remap]
+
+importer="font_data_dynamic"
+type="FontFile"
+uid="uid://bc81i1xk0wc1c"
+path="res://.godot/imported/dante-3x5 v2.ttf-4280abb8572976f7a9310c121755c8b8.fontdata"
+
+[deps]
+
+source_file="res://assets/ui/Themes and fonts/dante-3x5 v2.ttf"
+dest_files=["res://.godot/imported/dante-3x5 v2.ttf-4280abb8572976f7a9310c121755c8b8.fontdata"]
+
+[params]
+
+Rendering=null
+antialiasing=1
+generate_mipmaps=true
+disable_embedded_bitmaps=false
+multichannel_signed_distance_field=false
+msdf_pixel_range=1
+msdf_size=250
+allow_system_fallback=true
+force_autohinter=false
+modulate_color_glyphs=false
+hinting=0
+subpixel_positioning=0
+keep_rounding_remainders=false
+oversampling=10.0
+Fallbacks=null
+fallbacks=[]
+Compress=null
+compress=false
+preload=[]
+language_support={}
+script_support={}
+opentype_features={}

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://pf2sna8jscfp"
+path="res://.godot/imported/thrusterFire_003.ogg-f669ffaafcbda98c35da16511c92821d.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney sci fi sounds/thrusterFire_003.ogg"
+dest_files=["res://.godot/imported/thrusterFire_003.ogg-f669ffaafcbda98c35da16511c92821d.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

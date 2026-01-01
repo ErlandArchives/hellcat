@@ -1,0 +1,25 @@
+[remap]
+
+importer="font_data_image"
+type="FontFile"
+uid="uid://diicn5i03ql22"
+path="res://.godot/imported/dante-3x5-bitmap.png-6333809d65b3db1cd7adea326e2fc301.fontdata"
+
+[deps]
+
+source_file="res://assets/ui/Themes and fonts/dante-3x5-bitmap.png"
+dest_files=["res://.godot/imported/dante-3x5-bitmap.png-6333809d65b3db1cd7adea326e2fc301.fontdata"]
+
+[params]
+
+character_ranges=PackedStringArray("32", "33", "34", "35", "36", "37", "38", "39", "40", "41", "42", "43", "44", "45", "46", "47", "48", "49", "50", "51", "52", "53", "54", "55", "56", "57", "58", "59", "60", "61", "62", "63", "64", "65", "66", "67", "68", "69", "70", "71", "72", "73", "74", "75", "76", "77", "78", "79", "80", "81", "82", "83", "84", "85", "86", "87", "88", "89", "90", "91", "92", "93", "94", "95", "96", "97", "98", "99", "100", "101", "102", "103", "104", "105", "106", "107", "108", "109", "110", "111", "112", "113", "114", "115", "116", "117", "118", "119", "120", "121", "122", "123", "124", "125", "126", "127")
+kerning_pairs=PackedStringArray()
+columns=16
+rows=6
+image_margin=Rect2i(0, 0, 0, 0)
+character_margin=Rect2i(0, 0, 0, 0)
+ascent=3
+descent=3
+fallbacks=[]
+compress=true
+scaling_mode=2

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dwo7sbil73yjp"
+path="res://.godot/imported/creak3.ogg-6fe4e89fd1037f1768f38975de0c39c7.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney rpg sounds/creak3.ogg"
+dest_files=["res://.godot/imported/creak3.ogg-6fe4e89fd1037f1768f38975de0c39c7.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

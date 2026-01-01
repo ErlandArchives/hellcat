@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://rccahlvicby"
+path="res://.godot/imported/impactWood_light_000.ogg-e4ce18cb6db612f9d0701c3eeed8b3f8.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney impact sounds/impactWood_light_000.ogg"
+dest_files=["res://.godot/imported/impactWood_light_000.ogg-e4ce18cb6db612f9d0701c3eeed8b3f8.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

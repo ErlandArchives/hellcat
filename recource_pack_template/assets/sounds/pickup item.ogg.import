@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c8rnah6dal0r3"
+path="res://.godot/imported/pickup item.ogg-6861764d573332404d470f264990eb14.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/pickup item.ogg"
+dest_files=["res://.godot/imported/pickup item.ogg-6861764d573332404d470f264990eb14.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

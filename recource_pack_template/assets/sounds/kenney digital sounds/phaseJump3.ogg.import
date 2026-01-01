@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://capphj8gtqtjt"
+path="res://.godot/imported/phaseJump3.ogg-9ec7f61d85fd06c4089c9c11b6fa8617.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney digital sounds/phaseJump3.ogg"
+dest_files=["res://.godot/imported/phaseJump3.ogg-9ec7f61d85fd06c4089c9c11b6fa8617.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

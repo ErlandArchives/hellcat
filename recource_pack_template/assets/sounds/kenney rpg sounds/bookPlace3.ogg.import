@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://b5jqeki5relvr"
+path="res://.godot/imported/bookPlace3.ogg-555911735e4f0460b7b825fd5ca2c5b2.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney rpg sounds/bookPlace3.ogg"
+dest_files=["res://.godot/imported/bookPlace3.ogg-555911735e4f0460b7b825fd5ca2c5b2.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

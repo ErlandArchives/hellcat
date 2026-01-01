@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://sdja61kkfp60"
+path="res://.godot/imported/zapThreeToneDown.ogg-0777c43e3b85a7410c6af25456547e7a.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney digital sounds/zapThreeToneDown.ogg"
+dest_files=["res://.godot/imported/zapThreeToneDown.ogg-0777c43e3b85a7410c6af25456547e7a.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

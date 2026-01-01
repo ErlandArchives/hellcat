@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c0qtclnm4jpxk"
+path="res://.godot/imported/laserRetro_002.ogg-c1ad1b1a5a9ce098bfdb948cd959a9c0.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney sci fi sounds/laserRetro_002.ogg"
+dest_files=["res://.godot/imported/laserRetro_002.ogg-c1ad1b1a5a9ce098bfdb948cd959a9c0.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

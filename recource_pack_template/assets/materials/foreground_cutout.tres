@@ -1,0 +1,27 @@
+[gd_resource type="ShaderMaterial" load_steps=4 format=3 uid="uid://c0oe0kp5pjc15"]
+
+[ext_resource type="Shader" uid="uid://dwdb27c3llfoe" path="res://src/vfx/haze_background.gdshader" id="1"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_ey101"]
+noise_type = 2
+seed = 2
+frequency = 0.0372
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_j10jj"]
+noise = SubResource("FastNoiseLite_ey101")
+seamless = true
+seamless_blend_skirt = 0.531
+
+[resource]
+shader = ExtResource("1")
+shader_parameter/min_cut = 100.0
+shader_parameter/max_cut = 200.0
+shader_parameter/cut_positions = PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/cut_count = 1
+shader_parameter/dithering = true
+shader_parameter/quantize_groups = 1
+shader_parameter/haze_noise = SubResource("NoiseTexture2D_j10jj")
+shader_parameter/haze_strength = 0.45000000670554
+shader_parameter/haze_speed = 0.2500000037253
+shader_parameter/haze_scale = Vector2(0.5, 1)
+shader_parameter/use_cutout = true

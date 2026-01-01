@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bls7hb5uiypf1"
+path="res://.godot/imported/beltHandle1.ogg-6bb4307f5efb2c92fd1c018d57c06d4e.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney rpg sounds/beltHandle1.ogg"
+dest_files=["res://.godot/imported/beltHandle1.ogg-6bb4307f5efb2c92fd1c018d57c06d4e.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

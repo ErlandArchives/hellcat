@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://b8whv1wjaicv0"
+path="res://.godot/imported/powerUp10.ogg-9de025c292e60753a63dae1e29df2f78.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney digital sounds/powerUp10.ogg"
+dest_files=["res://.godot/imported/powerUp10.ogg-9de025c292e60753a63dae1e29df2f78.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

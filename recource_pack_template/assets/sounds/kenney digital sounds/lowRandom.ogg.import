@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://56l5vwmsu43j"
+path="res://.godot/imported/lowRandom.ogg-94845529db0463b242da3a7c5133ae99.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney digital sounds/lowRandom.ogg"
+dest_files=["res://.godot/imported/lowRandom.ogg-94845529db0463b242da3a7c5133ae99.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

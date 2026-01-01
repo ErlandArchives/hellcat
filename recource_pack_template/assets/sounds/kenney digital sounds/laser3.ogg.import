@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dx8o1o7hwb10t"
+path="res://.godot/imported/laser3.ogg-22f76e56fbefdb3787b715ed5ba4d2fd.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney digital sounds/laser3.ogg"
+dest_files=["res://.godot/imported/laser3.ogg-22f76e56fbefdb3787b715ed5ba4d2fd.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

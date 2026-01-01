@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://uudr30iafuax"
+path="res://.godot/imported/threeTone1.ogg-17e8a2156c2b9e92db40d0c233961bcb.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/kenney digital sounds/threeTone1.ogg"
+dest_files=["res://.godot/imported/threeTone1.ogg-17e8a2156c2b9e92db40d0c233961bcb.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

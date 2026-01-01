@@ -1,0 +1,14 @@
+[remap]
+
+importer="com.timothyqiu.gdfxr.importer"
+type="AudioStreamWAV"
+uid="uid://bl31cdypwhuex"
+path="res://.godot/imported/enemy_shoot_temp1.sfxr-929d59a2a1e4d509086e479ed0307243.sample"
+
+[deps]
+
+source_file="res://assets/sounds/enemy_shoot_temp1.sfxr"
+dest_files=["res://.godot/imported/enemy_shoot_temp1.sfxr-929d59a2a1e4d509086e479ed0307243.sample"]
+
+[params]
+
